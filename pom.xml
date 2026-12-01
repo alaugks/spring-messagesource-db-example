@@ -22,7 +22,7 @@
     <url>https://github.com/alaugks/spring-messagesource-db-example</url>
 
     <properties>
-        <spring-boot.version>4.1.2</spring-boot.version>
+        <spring-boot.version>4.2.0</spring-boot.version>
     </properties>
 
     <dependencyManagement>
